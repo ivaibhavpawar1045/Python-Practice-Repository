@@ -1,6 +1,6 @@
 
 """
-Problem:  Write a short Python program that prints the truth tables for AND, OR, and NOT.
+Problem:  Write a short Python program that prints the truth tables for AND, OR, and NOT
 
 Platform: Gemini
 
