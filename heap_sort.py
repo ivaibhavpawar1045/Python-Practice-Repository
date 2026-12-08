@@ -1,8 +1,9 @@
 """
 Problem:  Program that use Heap Sort
+
 Platform: Perplexity
 
-Difficulty: easy 
+Difficulty: mid
 
 """
 
