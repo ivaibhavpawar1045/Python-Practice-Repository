@@ -3,7 +3,7 @@
 """
 Problem:  Use of Replication Operator
 
-Platform : HackerRank
+Platform : Perplexity
 
 Difficulty: Mid
 
