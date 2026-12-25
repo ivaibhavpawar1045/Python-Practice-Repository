@@ -1,7 +1,7 @@
 
 
 """
-Problem:  Show me how to use bitwise operators
+Problem:  Show how to use bitwise operators
 
 Platform: SelfStudy
 
